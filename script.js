@@ -264,7 +264,7 @@ function downloadCV() {
         <div class="header">
             <h1>MAULANA GALANG PUTRA SYAFAAT</h1>
             <h2>Software Developer | Rekayasa Perangkat Lunak</h2>
-            <p>📍 Krian, Sidoarjo, Jawa Timur | ✉️ maulanagalang@email.com | 📱 +62 812-XXXX-XXXX</p>
+            <p>📍 Krian, Sidoarjo, Jawa Timur | ✉️ galangmaulana0401@gmail.com | 📱 +62 889-9187-0659</p>
         </div>
 
         <div class="section">
@@ -280,7 +280,7 @@ function downloadCV() {
                     <p>Rekayasa Perangkat Lunak (RPL)</p>
                 </div>
                 <div style="text-align: right;">
-                    <p>2023 - Sekarang</p>
+                    <p>2026 - Sekarang</p>
                     <p>Sidoarjo, Jawa Timur</p>
                 </div>
             </div>
@@ -291,15 +291,8 @@ function downloadCV() {
             <div class="skills-list">
                 <span class="skill-tag">HTML/CSS</span>
                 <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">PHP</span>
                 <span class="skill-tag">Python</span>
                 <span class="skill-tag">Java</span>
-                <span class="skill-tag">MySQL</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Laravel</span>
-                <span class="skill-tag">Git</span>
-                <span class="skill-tag">Figma</span>
-                <span class="skill-tag">Bootstrap</span>
                 <span class="skill-tag">Android Studio</span>
             </div>
         </div>
@@ -307,54 +300,46 @@ function downloadCV() {
         <div class="section">
             <h3>Proyek</h3>
             <div class="project-item">
-                <h4>Sistem Informasi Sekolah</h4>
-                <p>Aplikasi web untuk mengelola data siswa, guru, dan nilai menggunakan PHP & MySQL.</p>
+                <h4>Sistem sandang pangan</h4>
+                <p>mengelola tanaman untuk kebutuhan pangan masyarakat maupun untuk diri sendiri.</p>
             </div>
             <div class="project-item">
-                <h4>E-Commerce Landing Page</h4>
-                <p>Landing page modern untuk toko online dengan desain responsif dan animasi smooth.</p>
+                <h4>Coming Soon</h4>
+                <p>Projek menyusull</p>
             </div>
             <div class="project-item">
-                <h4>Aplikasi Kasir (POS)</h4>
-                <p>Aplikasi point of sale untuk UMKM dengan fitur laporan penjualan dan stok barang.</p>
+                <h4>Coming Soon</h4>
+                <p>Projek menyusull</p>
             </div>
             <div class="project-item">
-                <h4>Aplikasi Perpustakaan</h4>
-                <p>Sistem manajemen perpustakaan dengan fitur peminjaman, pengembalian, dan denda otomatis.</p>
-            </div>
-            <div class="project-item">
-                <h4>Blog Pribadi</h4>
-                <p>Website blog personal dengan fitur CRUD artikel, komentar, dan kategori postingan.</p>
-            </div>
-            <div class="project-item">
-                <h4>Aplikasi To-Do List</h4>
-                <p>Aplikasi pencatat tugas harian dengan notifikasi pengingat dan kategori prioritas.</p>
+                <h4>Coming Soon</h4>
+                <p>Projek menyusull</p>
             </div>
         </div>
 
         <div class="section">
-            <h3>Sertifikat</h3>
+            <h3>Certificates</h3>
             <ul>
-                <li>Sertifikat Web Development - Dicoding Indonesia (2025)</li>
-                <li>Sertifikat JavaScript Dasar - Progate (2025)</li>
-                <li>Sertifikat Database MySQL - Udemy (2024)</li>
-                <li>Sertifikat Lomba LKS - SMK Krian 1 Sidoarjo (2025)</li>
+                <li>Certificate in HTML - coding Indonesia (2026)</li>
+                <li>Certificate in CSS - coding Indonesia (2026)</li>
+                <li>Certificate in JavaScript - coding Indonesia (2026)</li>
+                <li>Certificate in Python - coding Indonesia (2026)</li>
             </ul>
         </div>
 
         <div class="section">
-            <h3>Alasan Memilih Jurusan RPL</h3>
-            <p>Saya memilih jurusan Rekayasa Perangkat Lunak karena memiliki ketertarikan yang besar terhadap dunia teknologi dan pemrograman. Saya percaya bahwa software memiliki kekuatan untuk mengubah dunia — dari aplikasi sederhana hingga sistem kompleks yang membantu banyak orang. Di jurusan ini, saya dapat mengembangkan kemampuan teknis dan kreativitas untuk menciptakan solusi digital yang berdampak.</p>
+            <h3>Reason for Choosing RPL Major</h3>
+            <p>I choose the RPL major because I have a great interest in the world of technology and programming. I believe that software has the power to change the world — from simple applications to complex systems that help many people. In this major, I can develop my technical skills and creativity to create impactful digital solutions.</p>
         </div>
 
         <div class="section">
-            <h3>Kontak</h3>
+            <h3>Contact</h3>
             <ul>
-                <li>📧 Email: maulanagalang@email.com</li>
-                <li>📱 Telepon: +62 812-XXXX-XXXX</li>
-                <li>💼 LinkedIn: linkedin.com/in/USERNAME_LINKEDIN_KAMU</li>
-                <li>💻 GitHub: github.com/USERNAME_GITHUB_KAMU</li>
-                <li>📷 Instagram: @USERNAME_INSTAGRAM_KAMU</li>
+                <li>📧 Email: galangmaulana0401@gmail.com</li>
+                <li>📱 Telepon: +62 889-9187-0659</li>
+                <li>💼 LinkedIn: https://www.linkedin.com/in/maulana-galang-0a8b7044a</li>
+                <li>💻 GitHub: https://github.com/maulanagalangputrasyafaat</li>
+                <li>📷 Instagram: https://www.instagram.com/renr.en649</li>
             </ul>
         </div>
     </body>
